@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.5](https://github.com/dakotahp/linkding-cleaner/compare/v0.3.4...v0.3.5) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** bump Go toolchain to 1.26.12 ([b3a1862](https://github.com/dakotahp/linkding-cleaner/commit/b3a186217e35b0c9d6ac5b5c72c7cdfd63aa7e55))
+
 ## [0.3.4](https://github.com/dakotahp/linkding-cleaner/compare/v0.3.3...v0.3.4) (2026-11-12)
 
 
